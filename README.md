@@ -4,7 +4,7 @@ Sistema de Gobernanza Activa, Cumplimiento Normativo (ISO/IEC 27001:2022) y Comp
 
 - **Institución:** Instituto Profesional INACAP – Sede La Serena
 - **Asignatura:** Diseño de Arquitectura de Redes Seguras (Docente: Marcos Rodríguez Cerda)
-- **Sistema Publicado (Cloudflare Pages):** `https://darsr-grupo1.pages.dev`
+- **Sistema Publicado (Cloudflare Pages):** `https://darsr-grupo1-qdq.pages.dev`
 - **Infraestructura AWS (`us-east-1`):**
   - `VPC-INKA-GN`: `vpc-026534f7ae206b623` (`10.1.0.0/16`)
   - `SUBRED-PUBLICA-G1`: `subnet-04250e05bdf48a50b` (`10.1.1.0/24`) — `EC2-Web-G1` (`10.1.1.162` / `184.195.178.30`)
