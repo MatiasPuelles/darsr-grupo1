@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-07T00:56:52.691342Z",
+  "grupo": "darsr-grupo1",
+  "checks": [
+    {
+      "id": "CHK-01",
+      "control_soa": "A.8.20",
+      "estado": "CUMPLE",
+      "detalle": "Verificado en consola AWS: subnet-018bf6410a537b3ba sin IP pública y RT-PRIVADA-G1 local."
+    },
+    {
+      "id": "CHK-02",
+      "control_soa": "A.8.20",
+      "estado": "CUMPLE",
+      "detalle": "SG-DB-G1 permite 3306/TCP exclusivamente desde sg-09834e030f03b7ac6."
+    },
+    {
+      "id": "CHK-05",
+      "control_soa": "A.5.17",
+      "prueba": "Autenticación obligatoria en https://184.195.178.30/admin.php",
+      "resultado_obtenido": "HTTP Status=401 (401 Unauthorized esperado)",
+      "estado": "CUMPLE"
+    },
+    {
+      "id": "CHK-08",
+      "control_soa": "A.8.20",
+      "prueba": "Bloqueo de puerto 3306 desde Internet",
+      "resultado_obtenido": "Puerto 3306 cerrado/filtrado externamente",
+      "estado": "CUMPLE"
+    }
+  ]
+}
